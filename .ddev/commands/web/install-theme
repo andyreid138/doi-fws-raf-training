@@ -1,0 +1,10 @@
+#!/bin/bash
+
+## Description: Install the FWS Aerial theme
+## Usage: ./install-theme
+
+# Start the DDEV environment if not already running
+ddev start >/dev/null
+
+# Go to the correct dir and install the Aerial theme
+ddev exec bash -lc 'cd web/themes/custom/fws_raf && npm install && npm run build'
